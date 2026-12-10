@@ -1,5 +1,7 @@
 # FORM-20504: Complete Resolution of Henning Fernau's Periodic Scheduling Open Problems (Dagstuhl Seminar 09511)
 
+[![unsolved-science PR #4866](https://img.shields.io/badge/unsolved--science-PR%20%234866-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4866)
+
 This directory contains a complete, machine-verified resolution of **Henning Fernau's Periodic Scheduling open problems** (Versions 1 and 3) from:
 
 > Erik D. Demaine, MohammadTaghi Hajiaghayi, and Dániel Marx (eds.),
