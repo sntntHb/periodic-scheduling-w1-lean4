@@ -1,6 +1,7 @@
 # FORM-20504: Complete Resolution of Henning Fernau's Periodic Scheduling Open Problems (Dagstuhl Seminar 09511)
 
 [![unsolved-science PR #4866](https://img.shields.io/badge/unsolved--science-PR%20%234866-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4866)
+[![Verify Lean 4](https://github.com/sntntHb/periodic-scheduling-w1-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/periodic-scheduling-w1-lean4/actions/workflows/verify.yml)
 
 This directory contains a complete, machine-verified resolution of **Henning Fernau's Periodic Scheduling open problems** (Versions 1 and 3) from:
 

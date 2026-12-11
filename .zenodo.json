@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20504: Complete Resolution of Henning Fernau's Periodic Scheduling Open Problems (Dagstuhl Seminar 09511)",
+  "description": "Standalone Init-only Lean 4 formalization resolving Henning Fernau's Periodic Scheduling W[1]-membership open problems (Dagstuhl 09511 / FORM-20504)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
